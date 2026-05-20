@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Data files (IMPORTANT - keep repo clean)
+data/
+*.csv
+
+# Output files (graphs, results)
+outputs/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Jupyter
+*.ipynb_checkpoints
+
+# Pytest
+.pytest_cache/
